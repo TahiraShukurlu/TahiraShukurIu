@@ -1,5 +1,5 @@
 
-# Hi, I'm Tahira Shukurli 👋
+# Hi, I'm Tahira Shukurlu 👋
 
 ### SQL Data Analyst | PostgreSQL | Business & Customer Analytics
 
